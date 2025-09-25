@@ -1,0 +1,6 @@
+numbers =[1,2,3,2,4,5]
+for num in numbers:
+    if num%2==1:
+     print("skip")
+    continue
+    print(numbers)
